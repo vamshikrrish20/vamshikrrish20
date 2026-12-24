@@ -123,6 +123,7 @@ Completed graduate coursework at Pace University, preserved to showcase my found
       Explore anime engagement, average-score estimation and content-based recommendations using a historical MyAnimeList dataset.
       <p><strong>17,562</strong> titles · <strong>546,123</strong> sampled interactions</p>
       <p>Python · Jupyter · XGBoost · scikit-learn</p>
+      <p><a href="https://github.com/vamshikrrish20/Anime_Viewership_Analysis">Explore the repository</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Airports Geospatial Data Analysis</h3>
