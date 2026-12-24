@@ -112,13 +112,26 @@ My career began in aviation operations, moved through technical support and huma
 
 </details>
 
-<details>
-  <summary><strong>Academic projects</strong></summary>
+## Academic projects
 
-- **Anime Viewership Analysis:** Recommendation modeling with MyAnimeList data, Python, XGBoost and cosine similarity.
-- **Geospatial Database Analysis:** Airport data analysis and spatial queries using PostgreSQL, PostGIS and SQL.
+Completed graduate coursework at Pace University, preserved to showcase my foundations in data science and database systems.
 
-</details>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 Anime Viewership Analysis</h3>
+      Explore anime engagement, average-score estimation and content-based recommendations using a historical MyAnimeList dataset.
+      <p><strong>17,562</strong> titles · <strong>546,123</strong> sampled interactions</p>
+      <p>Python · Jupyter · XGBoost · scikit-learn</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Airports Geospatial Data Analysis</h3>
+      Explore global airport locations using spatial data, database queries and geographic analysis.
+      <p>PostgreSQL · PostGIS · SQL · OurAirports</p>
+      <p><a href="https://github.com/vamshikrrish20/Airports-Geospatial-Data-Analysis">Explore the repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Certifications & achievements
 
