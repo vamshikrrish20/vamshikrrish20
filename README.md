@@ -1,103 +1,181 @@
 <div align="center">
+  <a href="https://vamshikrishnabangaru.com/">
+    <img src="assets/portfolio-hero.jpg" width="100%" alt="Vamshi Krishna Bangaru — Connecting data with purpose. Data Integration Analyst at Reel Works and Salesforce Certified Platform Administrator. A Salesforce-centered technology ecosystem." />
+  </a>
 
-# Vamshi Krishna Bangaru
-
-### Connecting data with purpose.
-
-**Data Integration Analyst at Reel Works** · **Salesforce Certified Platform Administrator**
-
-New York Metropolitan Area
-
-[Portfolio](https://vamshikrishnabangaru.com/) · [LinkedIn](https://www.linkedin.com/in/vamshikrishnabangaru/) · [Trailblazer](https://www.salesforce.com/trailblazer/vamshikrishnabangaru)
-
+  <p>
+    <a href="https://vamshikrishnabangaru.com/"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/vamshikrishnabangaru/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://www.salesforce.com/trailblazer/vamshikrishnabangaru">Trailblazer</a>
+  </p>
 </div>
 
----
+# Hi, I'm Vamshi. 👋
 
-## About me
+I build connected systems, automate workflows and turn information into insights that help people make better decisions.
 
-I connect data, technology and people to simplify everyday work, uncover meaningful insights and make community impact visible.
-
-At **Reel Works**, a youth-serving nonprofit in Brooklyn, New York, I work across Salesforce administration, system integrations, automation, business intelligence and data quality. I enjoy translating everyday challenges into practical, reliable solutions that help teams make better decisions.
-
-I hold a **Master's degree in Data Science from Pace University** and a Bachelor's degree in Aeronautical Engineering. My journey across aviation, technical support, human resources and nonprofit technology has shaped how I approach systems, processes and the people who use them.
+I'm a **Data Integration Analyst at Reel Works**, a youth-serving nonprofit in Brooklyn, New York, and a **Salesforce Certified Platform Administrator** with a Master's degree in Data Science from Pace University.
 
 <div align="center">
 
-| **300+** | **Multiple** | **5 years** |
+| **300+** | **3** | **5 years** |
 | :---: | :---: | :---: |
-| Live visualizations supported | Platforms connected to Salesforce | Professional experience |
+| Live visualizations supported | Internal Salesforce tools designed and developed | Professional experience (nearly 3.5 with Salesforce) |
 
 </div>
 
-## What I build
+## My technology ecosystem
 
-| Area | Focus |
+<div align="center">
+  <img src="assets/tools/salesforce.svg" width="65" height="50" alt="Salesforce" /> &nbsp;&nbsp;
+  <img src="assets/tools/tableau.svg" width="50" height="50" alt="Tableau" /> &nbsp;&nbsp;
+  <img src="assets/tools/python.svg" width="50" height="50" alt="Python" /> &nbsp;&nbsp;
+  <img src="assets/tools/postgresql.svg" width="50" height="50" alt="PostgreSQL" /> &nbsp;&nbsp;
+  <img src="assets/tools/mysql.svg" width="60" height="50" alt="MySQL" />
+
+  **Salesforce · Tableau · Python · PostgreSQL · MySQL**
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>⚙️ CRM & automation</strong><br/>Salesforce, NPSP, Lightning, Flows, Apex, DLRS, validation rules</td>
+    <td width="50%" valign="top"><strong>📊 Business intelligence</strong><br/>Tableau Desktop, Cloud and Prep; Salesforce reporting and data preparation</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>🔗 Data integration</strong><br/>Typeform, GoFundMe Pro, Badgr, Instrumentl, DonorSearch, Asana, Zapier, APIs and webhooks</td>
+    <td valign="top"><strong>🧪 Data science & development</strong><br/>Python, SQL, R, machine learning, PostgreSQL, MySQL, PostGIS, Git and VS Code</td>
+  </tr>
+</table>
+
+## Work that helps people
+
+*Every record I connect belongs to someone.*
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔗 System Integrations</h3>
+      Connect organizational platforms with Salesforce to improve information consistency and streamline everyday workflows.
+      <p><a href="https://vamshikrishnabangaru.com/#project-integrations">Explore the project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Impact Analytics</h3>
+      Transform program and operational data into accessible reporting on participation, outcomes and performance.
+      <p><a href="https://vamshikrishnabangaru.com/#project-impact">Explore the project</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>📝 Survey & Outcomes</h3>
+      Connect participant surveys, scheduled follow-ups and structured outcome information through Salesforce.
+      <p><a href="https://vamshikrishnabangaru.com/#project-surveys">Explore the project</a></p>
+    </td>
+    <td valign="top">
+      <h3>📅 Attendance Tracker</h3>
+      A custom Salesforce application to simplify session attendance, participant management and reporting.
+      <p><a href="https://vamshikrishnabangaru.com/#project-attendance">Explore the project</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🏅 Badge Manager</h3>
+      Bring digital credential workflows closer to staff's primary CRM through Salesforce and Badgr.
+      <p><a href="https://vamshikrishnabangaru.com/#project-badges">Explore the project</a></p>
+    </td>
+    <td valign="top">
+      <h3>✉️ Email Composer</h3>
+      Help staff prepare communications within Salesforce using information already available in the CRM.
+      <p><a href="https://vamshikrishnabangaru.com/#project-composer">Explore the project</a></p>
+    </td>
+  </tr>
+</table>
+
+*These are professional contributions at Reel Works. Internal applications and organizational data are not published here.*
+
+## My journey 🚀
+
+My career began in aviation operations, moved through technical support and human resources, and led me to nonprofit technology. The common thread has always been making systems work better for the people who depend on them.
+
+<details>
+  <summary><strong>Explore my professional and educational journey</strong></summary>
+
+| Experience | Period |
 | :--- | :--- |
-| Salesforce & CRM | Data architecture, custom objects, Lightning, Flows, Apex and DLRS |
-| Data integration | Connected platforms, APIs, webhooks, field mapping and workflow automation |
-| Business intelligence | Tableau dashboards, reporting, data preparation and impact analytics |
-| Data quality | Validation, reconciliation, deduplication, standardization and governance |
-| Staff enablement | Requirements gathering, practical tools, documentation and technology adoption |
+| **Reel Works** · Data Integration Analyst | May 2024 – Present |
+| **Pace University** · MS in Data Science | Jan 2023 – Dec 2024 |
+| **Amazon** · Human Resources Associate | Jan – Apr 2022 |
+| **Tech Mahindra** · Technical Support Associate | Oct 2020 – Nov 2021 |
+| **Air India SATS** · Customer Service Representative | Apr 2019 – Oct 2020 |
+| **Institute of Aeronautical Engineering** · B.Tech in Aeronautical Engineering | Sep 2014 – May 2018 |
 
-## Selected professional work
+[Explore my full journey](https://vamshikrishnabangaru.com/#journey)
 
-| Solution | Purpose |
-| :--- | :--- |
-| **System Integrations** | Connect organizational platforms with Salesforce to improve information consistency and reduce repetitive work. |
-| **Impact Analytics** | Turn program and operational data into accessible Tableau and Salesforce reporting. |
-| **Survey & Outcomes** | Connect participant surveys, scheduled follow-ups and structured outcome data. |
-| **Attendance Tracker** | Simplify session-level attendance management through a custom Salesforce application. |
-| **Badge Manager** | Bring digital credential workflows into Salesforce through Badgr integration. |
-| **Email Composer** | Help staff prepare communications using information already available in their CRM. |
+</details>
 
-These are professional contributions at Reel Works, not public-source repositories. Learn more about my work through my [portfolio](https://vamshikrishnabangaru.com/).
+<details>
+  <summary><strong>Academic projects</strong></summary>
 
-## Technology toolkit
+- **Anime Viewership Analysis:** Recommendation modeling with MyAnimeList data, Python, XGBoost and cosine similarity.
+- **Geospatial Database Analysis:** Airport data analysis and spatial queries using PostgreSQL, PostGIS and SQL.
 
-| Domain | Tools & technologies |
-| :--- | :--- |
-| CRM & automation | Salesforce, NPSP, Lightning, Apex, Flows, DLRS, Zapier |
-| Analytics & visualization | Tableau Desktop, Tableau Cloud, Tableau Prep, Salesforce Reports |
-| Programming & data science | Python, SQL, R, Pandas, NumPy, scikit-learn |
-| Databases | PostgreSQL, MySQL, PostGIS |
-| Connected platforms | Typeform, GoFundMe Pro, Badgr, Instrumentl, DonorSearch, Asana |
-| Development | Git, GitHub, VS Code |
+</details>
 
-## Certifications & learning
+## Certifications & achievements
 
-- **Salesforce Certified Platform Administrator** · November 2026
-- **Google Data Analytics Professional Certificate** · December 2026
-- **Google Generative AI Leader**
-- **Salesforce Trailhead Double Star Ranger**
-- **Agentblazer Champion '26**
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/credentials/administrator.png" height="100" alt="Salesforce Certified Platform Administrator badge" /><br/>
+      <strong>Salesforce Certified Platform Administrator</strong><br/>
+      Salesforce
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/credentials/google-data-analytics.png" height="100" alt="Google Data Analytics certificate badge" /><br/>
+      <strong>Data Analytics Professional Certificate</strong><br/>
+      Google
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="assets/credentials/google-cloud.svg" height="100" width="100" alt="Google Cloud logo" /><br/>
+      <strong>Generative AI Leader</strong><br/>
+      Google Cloud
+    </td>
+    <td align="center" valign="top">
+      <img src="assets/credentials/ranger.png" height="100" alt="Double Star Ranger badge" /><br/>
+      <strong>Double Star Ranger</strong><br/>
+      Salesforce Trailhead
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
-| **257** | **37** | **106,625** |
-| :---: | :---: | :---: |
-| Trailhead badges | Trails | Points |
+### My Trailhead climb
 
-[Explore my Trailblazer achievements](https://www.salesforce.com/trailblazer/vamshikrishnabangaru) · [View my certifications](https://www.linkedin.com/in/vamshikrishnabangaru/details/certifications/)
+| **250+** | **35+** | **100K+** |
+| :---: | :---: | :---: |
+| Badges | Trails | Points |
+
+**Agentblazer Champion ’26**
+
+[View Trailblazer profile](https://www.salesforce.com/trailblazer/vamshikrishnabangaru) · [View certifications](https://www.linkedin.com/in/vamshikrishnabangaru/details/certifications/)
 
 </div>
-
-## Academic projects
-
-- **Anime Viewership Analysis:** Explored recommendation models using MyAnimeList data, Python, XGBoost and cosine similarity.
-- **Geospatial Database Analysis:** Analyzed airport data and spatial queries using PostgreSQL, PostGIS and SQL.
 
 ## Beyond the data
 
-I believe technology is most valuable when it makes people's work easier. Reliable data, thoughtful systems and accessible insights can help organizations focus on what matters.
+> The best solution is not always the most complex one.
 
-[Read my story: How Data Powers NYC Youth Filmmakers](https://www.reelworks.org/blog/vamshi-krishna-bangaru-data-and-impact)
+I believe that technology matters most when it makes people's work easier. Reliable data and thoughtful systems can turn information into meaningful action.
+
+🎬 [How Data Powers NYC Youth Filmmakers](https://www.reelworks.org/blog/vamshi-krishna-bangaru-data-and-impact) · Reel Works
 
 ---
 
 <div align="center">
 
-**Data · Technology · People · Purpose**
+**DATA &nbsp;·&nbsp; TECHNOLOGY &nbsp;·&nbsp; PEOPLE &nbsp;·&nbsp; PURPOSE**
 
 [Portfolio](https://vamshikrishnabangaru.com/) · [LinkedIn](https://www.linkedin.com/in/vamshikrishnabangaru/) · [Trailblazer](https://www.salesforce.com/trailblazer/vamshikrishnabangaru)
 
